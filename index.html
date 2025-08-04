@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jairos Andrei M. Ibe - Resume</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+        
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      border-radius: 12px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      color: #2e8b57;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      color: #555;
+      margin-top: 10px;
+    }
+
+    section {
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      color: #2e8b57;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #2e8b57;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      padding: 6px 0;
+    }
+
+    .skills li {
+      background: #e6ffe6;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 6px;
+    }
+
+    .contact li {
+      margin: 6px 0;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 400px;
+    }
+
+    form input[type="text"] {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    form input[type="submit"] {
+      background: #2e8b57;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    form input[type="submit"]:hover {
+      background: #246f46;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>😎 Jairos Andrei M. Ibe</h1>
+      <p id="demo"></p>
+    </header>
+
+    <section>
+      <h2>🤙🏻 About Me</h2>
+      <p>My motto in life is: <em>"Wear the hustle until it turns into success."</em></p>
+    </section>
+
+    <section>
+      <h2>🎓 Education</h2>
+      <ul>
+        <li><strong>Primary:</strong> Bamban Central Elementary School</li>
+        <li><strong>Secondary:</strong> San Roque National High School</li>
+        <li><strong>Present:</strong> Dominican College of Tarlac, Inc.</li>
+        <li><strong>Course:</strong> Bachelor of Science in Information Technology</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🛠️ Skills</h2>
+      <ul class="skills">
+        <li>Customer Service</li>
+        <li>Leadership</li>
+        <li>Time Management</li>
+        <li>Interpersonal Communication</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>💼 Projects or Experience</h2>
+      <ul>
+        <li>Service Crew at McDonald's Bamban</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>📫 Contact Me</h2>
+      <ul class="contact">
+        <li><strong>Phone:</strong> 09266119247</li>
+        <li><strong>Facebook:</strong> Jairos Ibe</li>
+        <li><strong>Email:</strong> jairosibe251@gmail.com</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>💬 Comment Section</h2>
+      <form action="#">
+        <input type="text" id="fname" name="fname" placeholder="First name">
+        <input type="text" id="lname" name="lname" placeholder="Last name">
+        <input type="submit" value="Submit">
+      </form>
+    </section>
+  </div>
+
+  <script>
+    const options = { 
+      timeZone: 'Asia/Manila', 
+      year: 'numeric', 
+      month: '2-digit', 
+      day: '2-digit', 
+      hour: '2-digit', 
+      minute: '2-digit', 
+      second: '2-digit', 
+      hour12: true 
+    };
+    const dateInPHT = new Date().toLocaleString('en-US', options);
+    document.getElementById('demo').innerHTML = dateInPHT;
+  </script>
+</body>
+</html>
